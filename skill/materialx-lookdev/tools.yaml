@@ -35,7 +35,7 @@ tools:
     output_schema: {type: object}
 
   - name: inspect_document
-    description: List nodes and material relationships in a MaterialX document.
+    description: List node names, categories, and types in a MaterialX document.
     source_file: scripts/inspect_document.py
     execution: sync
     affinity: any
