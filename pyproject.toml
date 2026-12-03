@@ -14,7 +14,7 @@ version = "0.1.0"
 description = "MaterialX look-development skills for DCC-MCP"
 requires-python = ">=3.9"
 license = {text = "MIT"}
-dependencies = ["MaterialX>=1.38", "dcc-mcp-core>=0.19"]
+dependencies = ["MaterialX>=1.38", "dcc-mcp-core>=0.22.2"]
 
 [project.optional-dependencies]
 test = ["pytest>=8"]
