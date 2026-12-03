@@ -2,7 +2,7 @@
 name: materialx-lookdev
 description: Interchange skill for creating, inspecting, and validating portable MaterialX look-development documents. Use between texture authoring and DCC or USD material import.
 license: MIT
-compatibility: "dcc-mcp-core 0.19+, MaterialX 1.38+, Python 3.9+"
+compatibility: "dcc-mcp-core 0.22.2+, MaterialX 1.38+, Python 3.9+"
 metadata:
   dcc-mcp:
     dcc: python
