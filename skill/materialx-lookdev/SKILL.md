@@ -21,3 +21,6 @@ Create a portable Standard Surface starting point and validate `.mtlx` files
 before DCC import. Renderer-specific translation and material assignment remain
 owned by the target adapter.
 
+
+`create_standard_surface` does not check whether its output path already exists
+before passing it to MaterialX. Choose a new path to protect existing documents.

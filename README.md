@@ -62,7 +62,18 @@ across Maya, Houdini, Blender, USD/Hydra, Unreal, and renderer pipelines.
 
 `materialx-lookdev` creates a minimal Standard Surface material, validates `.mtlx`
 documents, and lists their nodes. Host adapters remain responsible for import,
-renderer translation, and scene assignment.
+renderer translation, and scene assignment. `create_standard_surface` passes
+the requested output path to MaterialX without checking whether a file already
+exists; choose a new path to avoid risking an existing document.
+
+The official marketplace lists `dcc-materialx` as a skill package. Inspect its
+pinned revision before installing; the catalog may select an older revision
+than this repository's current main branch:
+
+```bash
+dccmcp marketplace inspect dcc-materialx
+dccmcp marketplace install dcc-materialx
+```
 
 Install the official Python bindings in the adapter environment before loading:
 
