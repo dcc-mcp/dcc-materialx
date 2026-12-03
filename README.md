@@ -81,6 +81,17 @@ Install the official Python bindings in the adapter environment before loading:
 pip install MaterialX
 ```
 
+If an adapter is already running, ask it to rescan installed skill paths after
+installation and dependency setup:
+
+```bash
+dccmcp reload-skills --dcc-type <host>
+```
+
+Repeat for each affected host, or use `--instance-id <id>` to select a running
+instance. Check the reload result; if reloading is unavailable, restart the
+adapter. Follow the discovery result's `next_step` to load the skill when needed.
+
 ```mermaid
 flowchart LR
     T[Textures] --> M[MaterialX Standard Surface]
